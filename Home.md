@@ -11,5 +11,5 @@ Je ai écrit certaines spécification comme "_RAISE : si den = 0 : renvoie une e
 
 **Lien** code test main : https://github.com/BarryVanAllen/Dev_Info2/blob/main/main
 
-lien de la vidéo :
+lien de la vidéo : https://www.youtube.com/watch?v=IjtfrNGyCfk&feature=youtu.be
 => Je n'ai pas été très en profondeur par manque de temps, la vidéo dépasse déjà le temps alloué je m'en excuse.
