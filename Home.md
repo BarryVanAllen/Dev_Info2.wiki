@@ -10,3 +10,5 @@ numérateur.
 Je ai écrit certaines spécification comme "_RAISE : si den = 0 : renvoie une exception_" qu'une fois dans le constructeur car bien entendu l'erreur sera renvoyé dès l'initialisation de l'objet, alors il n'y a aucun intérêt à le précisé plusieurs fois.
 
 **Lien** code test main : https://github.com/BarryVanAllen/Dev_Info2/blob/main/main
+lien de la vidéo :
+=> Je n'ai pas été très en profondeur par manque de temps, la vidéo dépasse déjà le temps alloué je m'en excuse.
